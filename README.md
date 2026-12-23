@@ -4,10 +4,10 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6F61?style=for-the-badge&logo=vercel&logoColor=black)](https://sineha-kumari.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sineha-kumari-050a63265)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sneharani817@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=Sineha123&label=PROFILE%20VIEWS&color=FF6F61&style=for-the-badge)
+[![Portfolio](https://img.shields.io/badge/Portfolio-C9A86A?style=for-the-badge&logo=vercel&logoColor=black)](https://sineha-kumari.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-23272E?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sineha-kumari-050a63265)
+[![Email](https://img.shields.io/badge/Email-454C58?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sneharani817@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=Sineha123&label=PROFILE%20VIEWS&color=C9A86A&style=for-the-badge)
 
 </div>
 
@@ -106,12 +106,12 @@ const sineha = {
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sineha123&show_icons=true&hide_border=true&title_color=FF6F61&icon_color=FF6F61&text_color=ffffff&bg_color=0d1117&theme=radical" alt="Sineha's GitHub stats" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sineha123&hide_border=true&currStreakLabel=FF6F61&fire=FF6F61&ring=FF6F61&text_color=ffffff&bg_color=0d1117&theme=radical" alt="Sineha's contribution streak" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Sineha123&show_icons=true&hide_border=true&title_color=C9A86A&icon_color=C9A86A&text_color=ffffff&bg_color=0d1117" alt="Sineha's GitHub stats" width="49%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sineha123&hide_border=true&currStreakLabel=C9A86A&currStreakNum=FFFFFF&sideLabels=9AA3AE&sideNums=FFFFFF&dates=9AA3AE&fire=C9A86A&ring=C9A86A&bg_color=0d1117" alt="Sineha's contribution streak" width="49%" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sineha123&layout=compact&hide_border=true&title_color=FF6F61&text_color=ffffff&bg_color=0d1117&theme=radical" alt="Most used languages" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sineha123&layout=compact&hide_border=true&title_color=C9A86A&text_color=ffffff&bg_color=0d1117" alt="Most used languages" width="49%" />
 </div>
 
 ---
