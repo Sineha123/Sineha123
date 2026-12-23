@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF9D&height=260&section=header&text=Sineha%20Kumari&fontSize=80&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20AI%20%26%20Automation&descAlignY=58&descAlign=50&animation=twinkling" width="100%" alt="Sineha Kumari — Software Engineer, Full-Stack Developer, AI and Automation" />
+  <img src="banner.svg" width="100%" alt="Sineha Kumari — Software Engineer, Full-Stack Developer, AI and Automation" />
 </div>
 
 <div align="center">
@@ -12,7 +12,9 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF9D&center=true&vCenter=true&width=820&height=50&lines=Building+full-stack+web+applications;React+%2B+Node.js+%2B+FastAPI;LLM+integrations%2C+RAG+%26+automation;Open+to+remote+software+roles" alt="Building full-stack web applications with React, Node.js and FastAPI; LLM integrations, RAG and automation; open to remote software roles" />
+
+**Building full-stack web applications · React + Node.js + FastAPI · LLM integrations, RAG & automation · Open to remote software roles**
+
 </div>
 
 ---
@@ -112,6 +114,5 @@ const sineha = {
 
 [Portfolio](https://sineha-kumari.vercel.app) · [LinkedIn](https://linkedin.com/in/sineha-kumari-050a63265) · [sneharani817@gmail.com](mailto:sneharani817@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9D,100:000000&height=100&section=footer" width="100%" alt="" />
 
 </div>
