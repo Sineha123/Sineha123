@@ -96,7 +96,7 @@ const sineha = {
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sineha123&show_icons=true&hide_border=true&title_color=00FF9D&icon_color=00FF9D&text_color=ffffff&bg_color=0d1117&theme=radical&include_all_commits=true&count_private=true" alt="Sineha's GitHub stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Sineha123&show_icons=true&hide_border=true&title_color=00FF9D&icon_color=00FF9D&text_color=ffffff&bg_color=0d1117&theme=radical" alt="Sineha's GitHub stats" width="49%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sineha123&hide_border=true&currStreakLabel=00FF9D&fire=00FF9D&ring=00FF9D&text_color=ffffff&bg_color=0d1117&theme=radical" alt="Sineha's contribution streak" width="49%" />
 </div>
 
