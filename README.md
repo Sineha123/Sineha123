@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.svg" width="100%" alt="Sineha Kumari — Software Engineer, Full-Stack Developer, AI and Automation" />
+  <img src="banner.svg?v=2" width="100%" alt="Sineha Kumari — Software Engineer, Full-Stack Developer, AI and Automation" />
 </div>
 
 <div align="center">
@@ -18,11 +18,11 @@
 </div>
 
 <div align="center">
-  <img src="id-card.png" width="330" alt="Sineha Kumari — Software Engineer ID card, SZABIST University, Hyderabad, Pakistan, open to remote roles" />
+  <img src="id-card.png?v=2" width="330" alt="Sineha Kumari — Software Engineer ID card, SZABIST University, Hyderabad, Pakistan, open to remote roles" />
 </div>
 
 <div align="center">
-  <img src="glass-cards.png" width="100%" alt="Full-Stack: React, Node.js, FastAPI. AI and Automation: LLM, RAG, n8n, Groq. Open to Work: Remote, Hyderabad, Pakistan." />
+  <img src="glass-cards.png?v=2" width="100%" alt="Full-Stack: React, Node.js, FastAPI. AI and Automation: LLM, RAG, n8n, Groq. Open to Work: Remote, Hyderabad, Pakistan." />
 </div>
 
 ---
