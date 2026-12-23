@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner-grey-gold.svg" width="100%" alt="Sineha Kumari — Software Engineer, Full-Stack Developer, AI and Automation" />
+  <img src="header-swing-v2.gif" width="100%" alt="Sineha Kumari — Software Engineer, Full-Stack Developer, AI and Automation. Animated ID card swinging half inside the header and half below it, beside her name." />
 </div>
 
 <div align="center">
@@ -12,61 +12,84 @@
 </div>
 
 <div align="center">
+  <img src="divider-gold.gif" width="100%" alt="" />
+</div>
 
-**Building full-stack web applications · React + Node.js + FastAPI · LLM integrations, RAG & automation · Open to remote software roles**
+## ◆ Hi there, I'm Sineha 👋
 
+I build web experiences that feel **fast, clean, and a little bit alive** — full-stack applications with React frontends, Node.js / FastAPI backends, and AI woven in where it actually helps. Right now I'm in my final year of **BS Software Engineering at SZABIST University, Hyderabad** (expected January 2027), turning coursework, internships, and shipped projects into production-ready software.
+
+My sweet spot sits where **product engineering meets automation**: REST APIs and WebSockets, authentication and dashboards, databases that stay tidy under real data — and on the AI side, LLM integrations, RAG chatbots that answer from your own documents, and n8n / Groq / Gemini workflows that quietly remove repetitive work. I care about the details people feel: loading states, empty states, error messages, and interfaces that never make the user guess.
+
+Along the way I've interned across data, AI, and web teams, and I've been doing remote project work since 2024 alongside my degree. I'm currently **open to remote roles** in full-stack and AI/automation engineering — if you're building something interesting, **[my portfolio](https://sineha-kumari.vercel.app)** is the best place to see the work itself. ◆
+
+**◆ Experience**
+- **Data Analyst & AI Solutions Intern — RadixTech, Hyderabad** · turned raw datasets into analysis, insights, and visualizations, and mapped where AI features could genuinely help the product.
+- **Artificial Intelligence Intern — DecodeLabs, Remote** · applied core AI concepts in hands-on projects, from data handling to model-driven features.
+- **Web Development Intern — GAO Tek Inc., Remote** · built and optimized web experiences inside a real remote team workflow.
+- **Web Developer Trainee — iTeck Solution** · crafted modular, responsive HTML/CSS/JavaScript components and helped standardize the design system.
+- **Remote project work since 2024** — client-style builds delivered alongside my degree and internships.
+
+**◆ Skills**
+- **Frontend:** React, TypeScript, JavaScript, Tailwind CSS, Vite — responsive interfaces with polished motion and glassy detail
+- **Backend:** Node.js, Express, Python, FastAPI, REST APIs, WebSockets / Socket.IO, JWT authentication
+- **Databases:** MongoDB, MySQL, PostgreSQL, SQLite — schemas designed for the queries they'll actually serve
+- **AI & Automation:** LLM integrations, RAG pipelines, n8n workflows, Groq AI, Gemini, OpenCV
+- **Tools & Testing:** Git, GitHub, Docker, Playwright, Selenium, Jest, Vitest
+
+**◆ What I'm Building**
+- **Full-stack web apps** — React frontends on Node.js / FastAPI backends, with auth, dashboards, and deployment done properly
+- **AI automation** — RAG chatbots over real documents, LLM features, and n8n pipelines that save hours every week
+- **APIs & data tools** — clean endpoints, live updates over WebSockets, and interfaces that make data easy to read
+
+<div align="center">
+  <img src="glass-cards-animated.gif" width="100%" alt="Full-Stack: React, Node.js, FastAPI. AI and Automation: LLM, RAG, n8n, Groq. Open to Work: Remote, Hyderabad, Pakistan." />
 </div>
 
 <div align="center">
-  <img src="id-card-grey-gold.png" width="330" alt="Sineha Kumari — Software Engineer ID card, SZABIST University, Hyderabad, Pakistan, open to remote roles" />
+  <img src="divider-gold.gif" width="100%" alt="" />
 </div>
+
+## ◆ Tech Stack
 
 <div align="center">
-  <img src="glass-cards-grey-gold.png" width="100%" alt="Full-Stack: React, Node.js, FastAPI. AI and Automation: LLM, RAG, n8n, Groq. Open to Work: Remote, Hyderabad, Pakistan." />
+
+![React](https://img.shields.io/badge/React-23272E?style=for-the-badge&logo=react&logoColor=C9A86A)
+![Node.js](https://img.shields.io/badge/Node.js-454C58?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-23272E?style=for-the-badge&logo=fastapi&logoColor=C9A86A)
+![Python](https://img.shields.io/badge/Python-454C58?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-23272E?style=for-the-badge&logo=javascript&logoColor=C9A86A)
+![TypeScript](https://img.shields.io/badge/TypeScript-454C58?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-23272E?style=for-the-badge&logo=tailwindcss&logoColor=C9A86A)
+
+![MongoDB](https://img.shields.io/badge/MongoDB-454C58?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-23272E?style=for-the-badge&logo=mysql&logoColor=C9A86A)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-454C58?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-23272E?style=for-the-badge&logo=docker&logoColor=C9A86A)
+![Git](https://img.shields.io/badge/Git-454C58?style=for-the-badge&logo=git&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-23272E?style=for-the-badge&logo=n8n&logoColor=C9A86A)
+
+**LLM Integrations · RAG · Groq AI · Gemini · OpenCV · REST APIs · WebSockets · Playwright · Selenium**
+
 </div>
-
----
-
-## About Me
-
-Final-year **BS Software Engineering** student at **SZABIST University** (expected January 2027), based in **Hyderabad, Sindh, Pakistan**, with hands-on experience building full-stack web applications and AI-powered tools.
-
-I work across the stack — **React** on the frontend, **Node.js/Express** and **Python/FastAPI** on the backend — and build **LLM integrations, RAG pipelines, and workflow automation** with tools like n8n, Groq AI, and Gemini. I care about clean architecture, authentication, testing, and deploying things that actually work.
-
-**Currently open to:** junior software engineering, full-stack, and AI/automation roles and paid internships — remote or based in Hyderabad, Pakistan.
 
 ```javascript
 const sineha = {
   role: "Software Engineer | Full-Stack Developer | AI & Automation",
   education: "BS Software Engineering @ SZABIST University (expected Jan 2027)",
   location: "Hyderabad, Sindh, Pakistan",
-  stack: ["React", "Node.js", "Express", "FastAPI", "Python", "JavaScript"],
+  stack: ["React", "Node.js", "Express", "FastAPI", "Python", "TypeScript"],
   databases: ["MongoDB", "MySQL", "PostgreSQL", "SQLite"],
   ai: ["LLM Integrations", "RAG", "n8n", "Groq AI", "Gemini", "OpenCV"],
-  tools: ["Git", "GitHub", "Docker", "Playwright", "Selenium"],
   openTo: ["Remote roles", "Full-stack", "AI & Automation", "Paid internships"],
 };
 ```
 
----
-
-## Tech Stack
-
 <div align="center">
-
-| Languages | Frontend | Backend & Databases |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=python,js,php&theme=dark" alt="Python, JavaScript, PHP" /> | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap,vite&theme=dark" alt="React, HTML, CSS, Tailwind CSS, Bootstrap, Vite" /> | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres,sqlite&theme=dark" alt="Node.js, Express, FastAPI, MongoDB, MySQL, PostgreSQL, SQLite" /> |
-
-| AI & Automation | Tools |
-| :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" /><br/>LLM Integrations · RAG · n8n · Groq AI · Gemini · Pandas · NumPy | <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,selenium&theme=dark" alt="Git, GitHub, Docker, VS Code, Selenium" /><br/>Playwright · REST APIs · WebSockets · Socket.IO |
-
+  <img src="divider-gold.gif" width="100%" alt="" />
 </div>
 
----
-
-## Featured Projects
+## ◆ Featured Projects
 
 | Project | What it does | Tech |
 | :--- | :--- | :--- |
@@ -77,50 +100,57 @@ const sineha = {
 | **AI Code Optimizer** (Green Code) | Executes user code, measures CPU, memory, and energy use, and generates AI-optimized versions with an analytics dashboard | React · Node.js · Express · Gemini AI · Groq AI |
 | **MindScribe** — AI Learning Workspace | Converts documents into structured notes, insights, and study visuals using a BM25-based RAG pipeline | LLMs · RAG |
 
----
+<div align="center">
+  <img src="divider-gold.gif" width="100%" alt="" />
+</div>
 
-## Experience
+## ◆ Experience
 
-- **Data Analyst & AI Solutions Intern** — RadixTech, Hyderabad *(Jun – Jul 2026)*
-  Dataset analysis, actionable insights, data visualizations, and AI application use cases.
-- **Artificial Intelligence Intern** — DecodeLabs, Remote *(May – Jun 2026)*
-  Core AI concepts applied in practical projects; problem-solving with AI and machine learning.
-- **Web Development Intern** — GAO Tek Inc., Remote *(Feb – May 2026)*
-  Web development workflows and optimization with the Uploading Team.
-- **Web Developer Trainee** — iTeck Solution, On-site *(Jan – May 2024)*
-  Modular, responsive HTML/CSS/JavaScript components and a standardized design system.
-- **Project work for remote clients** *(2024 – Present)*
-  Full-stack web and AI/automation projects.
+| Role | Organisation | When |
+| :--- | :--- | :--- |
+| Data Analyst & AI Solutions Intern | RadixTech, Hyderabad | Jun – Jul 2026 |
+| Artificial Intelligence Intern | DecodeLabs, Remote | May – Jun 2026 |
+| Web Development Intern | GAO Tek Inc., Remote | Feb – May 2026 |
+| Web Developer Trainee | iTeck Solution, On-site | Jan – May 2024 |
 
----
+## ◆ Certifications & Achievements
 
-## Certifications & Achievements
-
-- Prompt Engineering — AI Certification *(2025)* · Google AI Essentials *(2025)* · How to Make AI Agents *(2026)*
-- Web Development & Designing — NAVTTC *(2024)*, **Best Performance Award**
-- Python Programming and Web Designing — Digital Sindh Institute *(2023)*
-- **Winner**, Output Prediction Game Competition *(2025)* · Participant, Tensor AI Hackathon, IEEE SZABIST *(2025)*
-
----
-
-## GitHub Stats
+- ✦ Prompt Engineering — AI Certification *(2025)* · Google AI Essentials *(2025)* · How to Make AI Agents *(2026)*
+- ✦ Web Development & Designing — NAVTTC *(2024)*, **Best Performance Award**
+- ✦ Python Programming and Web Designing — Digital Sindh Institute *(2023)*
+- ✦ **Winner**, Output Prediction Game Competition *(2025)* · Participant, Tensor AI Hackathon, IEEE SZABIST *(2025)*
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sineha123&show_icons=true&hide_border=true&title_color=C9A86A&icon_color=C9A86A&text_color=ffffff&bg_color=0d1117" alt="Sineha's GitHub stats" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sineha123&hide_border=true&currStreakLabel=C9A86A&currStreakNum=FFFFFF&sideLabels=9AA3AE&sideNums=FFFFFF&dates=9AA3AE&fire=C9A86A&ring=C9A86A&bg_color=0d1117" alt="Sineha's contribution streak" width="49%" />
+  <img src="divider-gold.gif" width="100%" alt="" />
+</div>
+
+## ◆ GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sineha123&show_icons=true&hide_border=true&title_color=C9A86A&icon_color=C9A86A&text_color=ffffff&bg_color=0d1117" alt="Sineha's GitHub stats" width="32%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sineha123&hide_border=true&currStreakLabel=C9A86A&currStreakNum=FFFFFF&sideLabels=9AA3AE&sideNums=FFFFFF&dates=9AA3AE&fire=C9A86A&ring=C9A86A&bg_color=0d1117" alt="Sineha's contribution streak" width="32%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sineha123&layout=compact&hide_border=true&title_color=C9A86A&text_color=ffffff&bg_color=0d1117" alt="Most used languages" width="32%" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sineha123&layout=compact&hide_border=true&title_color=C9A86A&text_color=ffffff&bg_color=0d1117" alt="Most used languages" width="49%" />
+  <img src="divider-gold.gif" width="100%" alt="" />
 </div>
 
----
+## ◆ Connect With Me
 
 <div align="center">
 
-**Let's build something useful.**
+[![Portfolio](https://img.shields.io/badge/Portfolio-C9A86A?style=for-the-badge&logo=vercel&logoColor=black)](https://sineha-kumari.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-23272E?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sineha-kumari-050a63265)
+[![Email](https://img.shields.io/badge/Email-454C58?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sneharani817@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-23272E?style=for-the-badge&logo=github&logoColor=C9A86A)](https://github.com/Sineha123)
 
-[Portfolio](https://sineha-kumari.vercel.app) · [LinkedIn](https://linkedin.com/in/sineha-kumari-050a63265) · [sneharani817@gmail.com](mailto:sneharani817@gmail.com)
+**Open to Remote Roles** — junior software engineering, full-stack, and AI/automation roles and paid internships, remote or based in Hyderabad, Pakistan.
 
+**◆ Let's build something useful. ◆**
 
+</div>
+
+<div align="center">
+  <img src="divider-gold.gif" width="100%" alt="" />
 </div>
